@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "fastmcp": {
+      "type": "http",
+      "url": "https://gofastmcp.com/mcp"
+    },
+    "lasuite-docs": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["tsx", "src/server.ts"]
+    }
+  }
+}

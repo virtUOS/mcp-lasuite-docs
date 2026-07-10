@@ -1,0 +1,32 @@
+{
+  "name": "mcp-lasuite-docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server giving an AI model access to a La Suite Docs account (list, read, create, update, share documents).",
+  "bin": {
+    "mcp-lasuite-docs": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/server.ts",
+    "login": "tsx src/cli.ts login",
+    "logout": "tsx src/cli.ts logout",
+    "whoami": "tsx src/cli.ts whoami",
+    "start": "node dist/server.js",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "dependencies": {
+    "@blocknote/core": "0.51.4",
+    "@blocknote/server-util": "0.51.4",
+    "fastmcp": "^4.4.0",
+    "playwright": "^1.61.1",
+    "yjs": "13.6.31",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
